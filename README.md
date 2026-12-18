@@ -122,7 +122,6 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Grad-CL: Source Free Domain Adaptation with Gradient Guided Feature Disalignment [`arxiv`](https://arxiv.org/abs/2509.10134) `BMVC'25`
 - Incorporating Pre-training Data Matters in Unsupervised Domain Adaptation [`paper`](https://doi.org/10.1109/tpami.2025.3572963) [`arxiv`](https://arxiv.org/abs/2308.03097) `TPAMI'25`
 - Intrinsic Consistency Preservation With Adaptively Reliable Samples for Source-Free Domain Adaptation [`paper`](https://doi.org/10.1109/tnnls.2024.3362948) [`code`](https://github.com/CFM-MSG/Code_ICPR) `TNNLS'25` [![Stars](https://img.shields.io/github/stars/CFM-MSG/Code_ICPR?style=social)](https://github.com/CFM-MSG/Code_ICPR)
-- Is user feedback always informative? Retrieval Latent Defending for Semi-Supervised Domain Adaptation without Source Data [`paper`](https://doi.org/10.1007/978-3-031-72698-9_5) [`arxiv`](https://arxiv.org/abs/2407.15383) `ECCV'25`
 - Label Calibration in Source Free Domain Adaptation [`paper`](https://openaccess.thecvf.com/content/WACV2025/html/Rai_Label_Calibration_in_Source_Free_Domain_Adaptation_WACV_2025_paper.html) [`arxiv`](https://arxiv.org/abs/2501.07072) `WACV'25`
 - Leveraging Frozen Batch Normalization for Co-Training in Source-Free Domain Adaptation [`paper`](https://proceedings.mlr.press/v258/deng25c.html) [`code`](https://github.com/SJTU-dxw/BN-SFDA) `AISTATS'25` [![Stars](https://img.shields.io/github/stars/SJTU-dxw/BN-SFDA?style=social)](https://github.com/SJTU-dxw/BN-SFDA)
 - Model adaptation via credible local context representation [`paper`](https://doi.org/10.1049/cit2.12228) `CAAI Transactions on Intelligence Technology'25`
@@ -157,6 +156,7 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Global self-sustaining and local inheritance for source-free unsupervised domain adaptation [`paper`](https://doi.org/10.1016/j.patcog.2024.110679) `Pattern Recognition'24`
 - Hierarchical Unsupervised Relation Distillation for Source-Free Domain Adaptation [`paper`](https://eccv.ecva.net/virtual/2024/poster/1198) `ECCV'24`
 - High-order Neighborhoods Know More: HyperGraph Learning Meets Source-free Unsupervised Domain Adaptation [`arxiv`](https://arxiv.org/abs/2405.06916) `arXiv'24`
+- Is user feedback always informative? Retrieval Latent Defending for Semi-Supervised Domain Adaptation without Source Data [`paper`](https://doi.org/10.1007/978-3-031-72698-9_5) [`arxiv`](https://arxiv.org/abs/2407.15383) `ECCV'24`
 - Key Design Choices in Source-Free Unsupervised Domain Adaptation: An In-depth Empirical Analysis [`arxiv`](https://arxiv.org/abs/2402.16090) `arXiv'24`
 - Learning Invariant Representation with Consistency and Diversity for Semi-supervised Source Hypothesis Transfer [`paper`](https://doi.org/10.1109/icassp48485.2024.10446948) [`arxiv`](https://arxiv.org/abs/2107.03008) [`code`](https://github.com/Wang-Xiaodong1899/SSHT) `ICASSP'24` [![Stars](https://img.shields.io/github/stars/Wang-Xiaodong1899/SSHT?style=social)](https://github.com/Wang-Xiaodong1899/SSHT)
 - Making the best of what we have: Novel strategies for training neural networks under restricted labeling information [`paper`](https://keep.lib.asu.edu/items/193841) `PhD Thesis'24`
@@ -340,9 +340,7 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Adaptive Dual Uncertainty Optimization: Boosting Monocular 3D Object Detection under Test-Time Shifts [`paper`](https://openaccess.thecvf.com/content/ICCV2025/html/Hu_Adaptive_Dual_Uncertainty_Optimization_Boosting_Monocular_3D_Object_Detection_under_ICCV_2025_paper.html) [`dataset`](https://huggingface.co/datasets/hzcar/duo) [`code`](https://github.com/hzcar/DUO) `ICCV'25` [![Stars](https://img.shields.io/github/stars/hzcar/DUO?style=social)](https://github.com/hzcar/DUO)
 - Context Aware Grounded Teacher for Source Free Object Detection [`arxiv`](https://arxiv.org/abs/2504.15404) [`project`](https://tajamul21.github.io/Grounded_Teacher/) `IJCV'25`
 - Dual-Rate Dynamic Teacher for Source-Free Domain Adaptive Object Detection [`paper`](https://openaccess.thecvf.com/content/ICCV2025/html/He_Dual-Rate_Dynamic_Teacher_for_Source-Free_Domain_Adaptive_Object_Detection_ICCV_2025_paper.html) `ICCV'25`
-- Dynamic Retraining-Updating Mean Teacher for Source-Free Object Detection [`paper`](https://doi.org/10.1007/978-3-031-72943-0_19) [`arxiv`](https://arxiv.org/abs/2407.16497) [`code`](https://github.com/lbktrinh/DRU) `ECCV'25` [![Stars](https://img.shields.io/github/stars/lbktrinh/DRU?style=social)](https://github.com/lbktrinh/DRU)
 - Efficient Test-time Adaptive Object Detection via Sensitivity-Guided Pruning [`paper`](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Efficient_Test-time_Adaptive_Object_Detection_via_Sensitivity-Guided_Pruning_CVPR_2025_paper.html) `CVPR'25`
-- Enhancing Source-Free Domain Adaptive Object Detection with Low-confidence Pseudo Label Distillation [`paper`](https://doi.org/10.1007/978-3-031-72907-2_20) [`arxiv`](https://arxiv.org/abs/2407.13524) [`code`](https://github.com/junia3/LPLD) `ECCV'25` [![Stars](https://img.shields.io/github/stars/junia3/LPLD?style=social)](https://github.com/junia3/LPLD)
 - Leveraging Confident Image Regions for Source-Free Domain-Adaptive Object Detection [`arxiv`](https://arxiv.org/abs/2501.10081) `arXiv'25`
 - MIAdapt: Source-free Few-shot Domain Adaptive Object Detection for Microscopic Images [`arxiv`](https://arxiv.org/abs/2503.03370) `arXiv'25`
 - Multi-Level Guided Discrepancy Learning for Source-Free Object Detection in Hazy Conditions [`paper`](https://doi.org/10.1109/tits.2025.3559384) `TITS'25`
@@ -355,6 +353,8 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 #### 2024
 
 - Balanced Teacher for Source-Free Object Detection [`paper`](https://doi.org/10.1109/tcsvt.2024.3376380) `TCSVT'24`
+- Dynamic Retraining-Updating Mean Teacher for Source-Free Object Detection [`paper`](https://doi.org/10.1007/978-3-031-72943-0_19) [`arxiv`](https://arxiv.org/abs/2407.16497) [`code`](https://github.com/lbktrinh/DRU) `ECCV'24` [![Stars](https://img.shields.io/github/stars/lbktrinh/DRU?style=social)](https://github.com/lbktrinh/DRU)
+- Enhancing Source-Free Domain Adaptive Object Detection with Low-confidence Pseudo Label Distillation [`paper`](https://doi.org/10.1007/978-3-031-72907-2_20) [`arxiv`](https://arxiv.org/abs/2407.13524) [`code`](https://github.com/junia3/LPLD) `ECCV'24` [![Stars](https://img.shields.io/github/stars/junia3/LPLD?style=social)](https://github.com/junia3/LPLD)
 - Improving Online Source-free Domain Adaptation for Object Detection by Unsupervised Data Acquisition [`arxiv`](https://arxiv.org/abs/2310.19258) `ECCV Workshops'24`
 - Multi-Prototype Guided Source-Free Domain Adaptive Object Detection for Autonomous Driving [`paper`](https://doi.org/10.1109/tiv.2023.3337795) `IEEE Transactions on Intelligent Vehicles'24`
 - Multi-source-free Domain Adaptive Object Detection [`paper`](https://doi.org/10.1007/s11263-024-02170-z) `IJCV'24`
@@ -416,7 +416,6 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 
 - 360SFUDA++: Towards Source-Free UDA for Panoramic Segmentation by Learning Reliable Category Prototypes [`paper`](https://doi.org/10.1109/TPAMI.2024.3490619) `TPAMI'25`
 - DC-TTA: Divide-and-Conquer Framework for Test-Time Adaptation of Interactive Segmentation [`paper`](https://openaccess.thecvf.com/content/ICCV2025/html/Kim_DC-TTA_Divide-and-Conquer_Framework_for_Test-Time_Adaptation_of_Interactive_Segmentation_ICCV_2025_paper.html) [`code`](https://github.com/jihun1998/DCTTA) `ICCV'25` [![Stars](https://img.shields.io/github/stars/jihun1998/DCTTA?style=social)](https://github.com/jihun1998/DCTTA)
-- FREST: Feature RESToration for Semantic Segmentation under Multiple Adverse Conditions [`paper`](https://doi.org/10.1007/978-3-031-73397-0_1) [`arxiv`](https://arxiv.org/abs/2407.13437) `ECCV'25`
 - Lost in Translation? Vocabulary Alignment for Source-Free Adaptation in Open-Vocabulary Semantic Segmentation [`arxiv`](https://arxiv.org/abs/2509.15225) [`code`](https://github.com/Sisso16/VocAlign) `BMVC'25` [![Stars](https://img.shields.io/github/stars/Sisso16/VocAlign?style=social)](https://github.com/Sisso16/VocAlign)
 - Mutual Learning for SAM Adaptation: A Dual Collaborative Network Framework for Source-Free Domain Transfer [`paper`](https://proceedings.mlr.press/v267/liu25ca.html) `ICML'25`
 - Supportive Negatives Spectral Augmentation for Source-Free Cross-Domain Segmentation [`paper`](https://doi.org/10.1609/aaai.v39i10.33148) `AAAI'25`
@@ -431,6 +430,7 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - CONDA: Continual Unsupervised Domain Adaptation Learning in Visual Perception for Self-Driving Cars [`arxiv`](https://arxiv.org/abs/2212.00621) `CVPR Workshops'24`
 - Crots: Cross-Domain Teacher–Student Learning for Source-Free Domain Adaptive Semantic Segmentation [`paper`](https://doi.org/10.1007/s11263-023-01863-1) `IJCV'24`
 - Exploring Prototype-Anchor Contrast for Semantic Segmentation [`paper`](https://doi.org/10.1109/tcsvt.2024.3370570) `TCSVT'24`
+- FREST: Feature RESToration for Semantic Segmentation under Multiple Adverse Conditions [`paper`](https://doi.org/10.1007/978-3-031-73397-0_1) [`arxiv`](https://arxiv.org/abs/2407.13437) `ECCV'24`
 - Generalized Source-Free Domain-adaptive Segmentation via Reliable Knowledge Propagation [`paper`](https://doi.org/10.1145/3664647.3680567) `ACM MM'24`
 - Online Continual Domain Adaptation for Semantic Image Segmentation Using Internal Representations [`arxiv`](https://arxiv.org/abs/2401.01035) `arXiv'24`
 - PIG: Prompt Images Guidance for Night-Time Scene Parsing [`paper`](https://doi.org/10.1109/tip.2024.3415963) [`arxiv`](https://arxiv.org/abs/2406.10531) [`code`](https://github.com/qiurui4shu/PIG) `TIP'24` [![Stars](https://img.shields.io/github/stars/qiurui4shu/PIG?style=social)](https://github.com/qiurui4shu/PIG)
@@ -544,14 +544,13 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Omni-Query Active Learning for Source-Free Domain Adaptive Cross-Modality 3D Semantic Segmentation [`paper`](https://doi.org/10.1609/aaai.v39i8.32941) `AAAI'25`
 - Point-Cache: Test-time Dynamic and Hierarchical Cache for Robust and Generalizable Point Cloud Analysis [`paper`](https://openaccess.thecvf.com/content/CVPR2025/html/Sun_Point-Cache_Test-time_Dynamic_and_Hierarchical_Cache_for_Robust_and_Generalizable_CVPR_2025_paper.html) [`dataset`](https://huggingface.co/datasets/auniquesun/Point-Cache) [`code`](https://github.com/auniquesun/Point-Cache) `CVPR'25` [![Stars](https://img.shields.io/github/stars/auniquesun/Point-Cache?style=social)](https://github.com/auniquesun/Point-Cache)
 - PointSFDA: Source-free Domain Adaptation for Point Cloud Completion [`arxiv`](https://arxiv.org/abs/2503.15144) [`code`](https://github.com/Starak-x/PointSFDA) `arXiv'25` [![Stars](https://img.shields.io/github/stars/Starak-x/PointSFDA?style=social)](https://github.com/Starak-x/PointSFDA)
-- Train Till You Drop: Towards Stable and Robust Source-free Unsupervised 3D Domain Adaptation [`paper`](https://doi.org/10.1007/978-3-031-72661-3_1) [`arxiv`](https://arxiv.org/abs/2409.04409) [`code`](https://github.com/valeoai/TTYD) `ECCV'25` [![Stars](https://img.shields.io/github/stars/valeoai/TTYD?style=social)](https://github.com/valeoai/TTYD)
 
 #### 2024
 
 - Attentive Prototypes for Source-free Unsupervised Domain Adaptive 3D Object Detection [`paper`](https://doi.org/10.1109/wacv57701.2024.00304) [`arxiv`](https://arxiv.org/abs/2111.15656) [`code`](https://github.com/deeptibhegde/AttentivePrototypeSFUDA) `WACV'24` [![Stars](https://img.shields.io/github/stars/deeptibhegde/AttentivePrototypeSFUDA?style=social)](https://github.com/deeptibhegde/AttentivePrototypeSFUDA)
 - GeoAdapt: Self-Supervised Test-Time Adaptation in LiDAR Place Recognition Using Geometric Priors [`paper`](https://doi.org/10.1109/lra.2023.3337698) [`arxiv`](https://arxiv.org/abs/2308.04638) `IEEE Robotics and Automation Letters'24`
 - Source-Free Domain Adaptation for Point Cloud Semantic Segmentation [`paper`](https://doi.org/10.1109/icme57554.2024.10687489) `ICME'24`
-- Towards Stable and Robust Source-free Unsupervised 3D Semantic Segmentation [`paper`](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/02968.pdf) `ECCV'24`
+- Train Till You Drop: Towards Stable and Robust Source-free Unsupervised 3D Domain Adaptation [`paper`](https://doi.org/10.1007/978-3-031-72661-3_1) [`arxiv`](https://arxiv.org/abs/2409.04409) [`code`](https://github.com/valeoai/TTYD) `ECCV'24` [![Stars](https://img.shields.io/github/stars/valeoai/TTYD?style=social)](https://github.com/valeoai/TTYD)
 
 #### 2023
 
@@ -640,7 +639,6 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 
 - Asymmetric Source-Free Unsupervised Domain Adaptation for Medical Image Diagnosis [`paper`](https://doi.org/10.1109/cai59869.2024.00051) `CAI'24`
 - Black-Box Unsupervised Domain Adaptation for Medical Image Segmentation [`paper`](https://doi.org/10.1007/978-3-031-45857-6_3) `MICCAI Workshops'24`
-- Cross Domain Pulmonary Nodule Detection Without Source Data [`paper`](https://doi.org/10.1007/978-981-99-8388-9_13) `Australasian AI'24`
 - Cross-domain additive learning of new knowledge rather than replacement [`paper`](https://doi.org/10.1007/s13534-024-00399-8) `Biomedical Engineering Letters'24`
 - Data privacy protection domain adaptation by roughing and finishing stage [`paper`](https://doi.org/10.1007/s00371-023-02794-1) `The Visual Computer'24`
 - Day-Night Adaptation: An Innovative Source-free Adaptation Framework for Medical Image Segmentation [`arxiv`](https://arxiv.org/abs/2410.13472) `arXiv'24`
@@ -666,10 +664,10 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Black-box Domain Adaptative Cell Segmentation via Multi-source Distillation [`paper`](https://doi.org/10.1007/978-3-031-43907-0_71) [`code`](https://github.com/NeuronXJTU/MBDA-CellSeg) `MICCAI'23` [![Stars](https://img.shields.io/github/stars/NeuronXJTU/MBDA-CellSeg?style=social)](https://github.com/NeuronXJTU/MBDA-CellSeg)
 - Black-box Source-free Domain Adaptation via Two-stage Knowledge Distillation [`arxiv`](https://arxiv.org/abs/2305.07881) `IJCAI Workshops'23`
 - Context-Aware Pseudo-Label Refinement for Source-Free Domain Adaptive Fundus Image Segmentation [`paper`](https://doi.org/10.1007/978-3-031-43990-2_58) [`arxiv`](https://arxiv.org/abs/2308.07731) [`code`](https://github.com/xmed-lab/CPR) `MICCAI'23` [![Stars](https://img.shields.io/github/stars/xmed-lab/CPR?style=social)](https://github.com/xmed-lab/CPR)
+- Cross Domain Pulmonary Nodule Detection Without Source Data [`paper`](https://doi.org/10.1007/978-981-99-8388-9_13) `Australasian AI'23`
 - Cross-platform privacy-preserving CT image COVID-19 diagnosis based on source-free domain adaptation [`paper`](https://doi.org/10.1016/j.knosys.2023.110324) `Knowledge-Based Systems'23`
 - Dual-Reference Source-Free Active Domain Adaptation for Nasopharyngeal Carcinoma Tumor Segmentation across Multiple Hospitals [`arxiv`](https://arxiv.org/abs/2309.13401) `arXiv'23`
 - Entropy-driven Adversarial Training For Source-free Medical Image Segmentation [`paper`](https://doi.org/10.1109/embc40787.2023.10341033) `EMBC'23`
-- FUSION: Fully Unsupervised Test-Time Stain Adaptation via Fused Normalization Statistics [`paper`](https://doi.org/10.1007/978-3-031-25082-8_38) [`arxiv`](https://arxiv.org/abs/2208.14206) `ECCV Workshops'23`
 - FVP: Fourier Visual Prompting for Source-Free Unsupervised Domain Adaptation of Medical Image Segmentation [`paper`](https://doi.org/10.1109/tmi.2023.3306105) [`arxiv`](https://arxiv.org/abs/2304.13672) `TMI'23`
 - Local-Global Pseudo-label Correction for Source-free Domain Adaptive Medical Image Segmentation [`arxiv`](https://arxiv.org/abs/2308.14312) `arXiv'23`
 - Memory Consistent Unsupervised Off-the-Shelf Model Adaptation for Source-Relaxed Medical Image Segmentation [`paper`](https://doi.org/10.1016/j.media.2022.102641) [`arxiv`](https://arxiv.org/abs/2209.07910) `MIA'23`
@@ -704,6 +702,7 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Alleviating Style Sensitivity then Adapting: Source-free Domain Adaptation for Medical Image Segmentation [`paper`](https://doi.org/10.1145/3503161.3548426) `ACM MM'22`
 - Denoising for Relaxing: Unsupervised Domain Adaptive Fundus Image Segmentation Without Source Data [`paper`](https://doi.org/10.1007/978-3-031-16443-9_21) `MICCAI'22`
 - Domain Adaptation for Medical Image Classification without Source Data [`paper`](https://doi.org/10.1109/bibm55620.2022.9995395) `BIBM'22`
+- FUSION: Fully Unsupervised Test-Time Stain Adaptation via Fused Normalization Statistics [`paper`](https://doi.org/10.1007/978-3-031-25082-8_38) [`arxiv`](https://arxiv.org/abs/2208.14206) `ECCV Workshops'22`
 - IOP-FL: Inside-Outside Personalization for Federated Medical Image Segmentation [`arxiv`](https://arxiv.org/abs/2204.08467) `TMI'22`
 - MetaTeacher: Coordinating Multi-Model Domain Adaptation for Medical Image Classification [`paper`](https://doi.org/10.52202/068431-1514) [`code`](https://github.com/wongzbb/metateacher) `NeurIPS'22` [![Stars](https://img.shields.io/github/stars/wongzbb/metateacher?style=social)](https://github.com/wongzbb/metateacher)
 - ProSFDA: Prompt Learning based Source-free Domain Adaptation for Medical Image Segmentation [`arxiv`](https://arxiv.org/abs/2211.11514) [`code`](https://github.com/ShishuaiHu/ProSFDA) `arXiv'22` [![Stars](https://img.shields.io/github/stars/ShishuaiHu/ProSFDA?style=social)](https://github.com/ShishuaiHu/ProSFDA)
@@ -1187,7 +1186,6 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Active source-free open-set domain adaptation [`paper`](https://doi.org/10.1016/j.knosys.2025.114342) `Knowledge-Based Systems'25`
 - ADU: Adaptive Detection of Unknown Categories in Black-Box Domain Adaptation [`paper`](https://openaccess.thecvf.com/content/CVPR2025/html/Lai_ADU_Adaptive_Detection_of_Unknown_Categories_in_Black-Box_Domain_Adaptation_CVPR_2025_paper.html) `CVPR'25`
 - Analysis of Pseudo-Labeling for Online Source-Free Universal Domain Adaptation [`arxiv`](https://arxiv.org/abs/2504.11992) `EUSIPCO'25`
-- COCA: Classifier-Oriented Calibration via Textual Prototype for Source-Free Universal Domain Adaptation [`paper`](https://doi.org/10.1007/978-981-96-0963-5_20) [`arxiv`](https://arxiv.org/abs/2308.10450) [`code`](https://github.com/XHomL/COCA) `ACCV'25` [![Stars](https://img.shields.io/github/stars/XHomL/COCA?style=social)](https://github.com/XHomL/COCA)
 - Distinguish Then Exploit: Source-free Open Set Domain Adaptation via Weight Barcode Estimation and Sparse Label Assignment [`paper`](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Distinguish_Then_Exploit_Source-free_Open_Set_Domain_Adaptation_via_Weight_CVPR_2025_paper.html) [`pdf`](https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Distinguish_Then_Exploit_Source-free_Open_Set_Domain_Adaptation_via_Weight_CVPR_2025_paper.pdf) `CVPR'25`
 - DM-POSA: Enhancing Open-World Test-Time Adaptation with Dual-Mode Matching and Prompt-Based Open Set Adaptation [`paper`](https://doi.org/10.24963/ijcai.2025/790) `IJCAI'25`
 - Dynamic Target Distribution Estimation for Source-Free Open-Set Domain Adaptation [`paper`](https://doi.org/10.1609/aaai.v39i21.34380) `AAAI'25`
@@ -1203,6 +1201,7 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 
 #### 2024
 
+- COCA: Classifier-Oriented Calibration via Textual Prototype for Source-Free Universal Domain Adaptation [`paper`](https://doi.org/10.1007/978-981-96-0963-5_20) [`arxiv`](https://arxiv.org/abs/2308.10450) [`code`](https://github.com/XHomL/COCA) `ACCV'24` [![Stars](https://img.shields.io/github/stars/XHomL/COCA?style=social)](https://github.com/XHomL/COCA)
 - Distill-SODA: Distilling Self-Supervised Vision Transformer for Source-Free Open-Set Domain Adaptation in Computational Pathology [`paper`](https://doi.org/10.1109/tmi.2024.3355645) [`arxiv`](https://arxiv.org/abs/2307.04596) `TMI'24`
 - LEAD: Learning Decomposition for Source-free Universal Domain Adaptation [`paper`](https://doi.org/10.1109/cvpr52733.2024.02202) [`arxiv`](https://arxiv.org/abs/2403.03421) [`code`](https://github.com/ispc-lab/LEAD) `CVPR'24` [![Stars](https://img.shields.io/github/stars/ispc-lab/LEAD?style=social)](https://github.com/ispc-lab/LEAD)
 - Robust Nearest Neighbors for Source-Free Domain Adaptation under Class Distribution Shift [`paper`](https://eccv.ecva.net/virtual/2024/poster/833) [`code`](https://github.com/CyberAgentAILab/Robust_Nearest_Neighbors_SFDA-CDS) `ECCV'24` [![Stars](https://img.shields.io/github/stars/CyberAgentAILab/Robust_Nearest_Neighbors_SFDA-CDS?style=social)](https://github.com/CyberAgentAILab/Robust_Nearest_Neighbors_SFDA-CDS)
@@ -1346,7 +1345,6 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 
 - Active source-free domain adaptation for intracranial EEG classification via neighborhood uncertainty and diversity [`paper`](https://doi.org/10.1016/j.bspc.2024.107464) `Biomedical Signal Processing and Control'25`
 - Effortless Active Labeling for Long-Term Test-Time Adaptation [`paper`](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Effortless_Active_Labeling_for_Long-Term_Test-Time_Adaptation_CVPR_2025_paper.html) [`code`](https://github.com/flash1803/EATTA) `CVPR'25` [![Stars](https://img.shields.io/github/stars/flash1803/EATTA?style=social)](https://github.com/flash1803/EATTA)
-- Learn from the Learnt: Source-Free Active Domain Adaptation via Contrastive Sampling and Visual Persistence [`paper`](https://doi.org/10.1007/978-3-031-73232-4_13) [`arxiv`](https://arxiv.org/abs/2407.18899) `ECCV'25`
 - Propensity-driven Uncertainty Learning for Sample Exploration in Source-Free Active Domain Adaptation [`arxiv`](https://arxiv.org/abs/2501.13517) `arXiv'25`
 - Source-Free Active Domain Adaptation via Augmentation-Based Sample Query and Progressive Model Adaptation [`paper`](https://doi.org/10.1109/TNNLS.2023.3338294) `TNNLS'25`
 - Structure-Based Uncertainty Estimation for Source-Free Active Domain Adaptation [`paper`](https://doi.org/10.1049/cvi2.70020) `IET Computer Vision'25`
@@ -1355,6 +1353,7 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 #### 2024
 
 - BIAS: Bridging Inactive and Active Samples for active source free domain adaptation [`paper`](https://doi.org/10.1016/j.knosys.2023.111151) `Knowledge-Based Systems'24`
+- Learn from the Learnt: Source-Free Active Domain Adaptation via Contrastive Sampling and Visual Persistence [`paper`](https://doi.org/10.1007/978-3-031-73232-4_13) [`arxiv`](https://arxiv.org/abs/2407.18899) `ECCV'24`
 - You only label once: A self‐adaptive clustering‐based method for source‐free active domain adaptation [`paper`](https://doi.org/10.1049/ipr2.13025) `IET Image Processing'24`
 
 #### 2023
@@ -1456,7 +1455,6 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Supplementary Prompt Learning for Vision-Language Models [`paper`](https://doi.org/10.1007/s11263-025-02451-1) `IJCV'25`
 - Task-to-Instance Prompt Learning for Vision-Language Models at Test Time [`paper`](https://doi.org/10.1109/tip.2025.3546840) [`code`](https://github.com/zhiheLu/TIPPLE) `TIP'25` [![Stars](https://img.shields.io/github/stars/zhiheLu/TIPPLE?style=social)](https://github.com/zhiheLu/TIPPLE)
 - Training-Free Test-Time Adaptation via Shape and Style Guidance for Vision-Language Models [`paper`](https://papers.nips.cc/paper_files/paper/2025/hash/e07ad202df8672e3cf9d0203d86f5a55-Abstract-Conference.html) `NeurIPS'25`
-- uCAP: An Unsupervised Prompting Method for Vision-Language Models [`paper`](https://doi.org/10.1007/978-3-031-72904-1_25) `ECCV'25`
 - ViLAaD: Enhancing "Attracting and Dispersing" Source-Free Domain Adaptation with Vision-and-Language Model [`arxiv`](https://arxiv.org/abs/2503.23529) `arXiv'25`
 
 #### 2024
@@ -1476,6 +1474,7 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - Source-Free Domain Adaptation with Frozen Multimodal Foundation Model [`paper`](https://openaccess.thecvf.com/content/CVPR2024/papers/Tang_Source-Free_Domain_Adaptation_with_Frozen_Multimodal_Foundation_Model_CVPR_2024_paper.pdf) [`arxiv`](https://arxiv.org/abs/2311.16510) [`code`](https://github.com/tntek/source-free-domain-adaptation) `CVPR'24` [![Stars](https://img.shields.io/github/stars/tntek/source-free-domain-adaptation?style=social)](https://github.com/tntek/source-free-domain-adaptation)
 - Towards Dynamic-Prompting Collaboration for Source-Free Domain Adaptation [`paper`](https://doi.org/10.24963/ijcai.2024/182) `IJCAI'24`
 - Training-Free Unsupervised Prompt for Vision-Language Models [`arxiv`](https://arxiv.org/abs/2404.16339) [`code`](https://github.com/wlb12345/TFUP) `arXiv'24` [![Stars](https://img.shields.io/github/stars/wlb12345/TFUP?style=social)](https://github.com/wlb12345/TFUP)
+- uCAP: An Unsupervised Prompting Method for Vision-Language Models [`paper`](https://doi.org/10.1007/978-3-031-72904-1_25) `ECCV'24`
 
 #### 2023
 
