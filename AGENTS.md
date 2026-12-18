@@ -74,7 +74,8 @@ adjacent settings the list already covers, and if its citation is accurate.
 
 Use the published venue where one exists, otherwise `arXiv`. Include `code`
 wherever a repository exists — it is the most useful field in the list. Keep
-sections ordered newest first.
+sections ordered newest first, under `#### YYYY` year sub-headings,
+alphabetical by title within a year.
 
 ## Check your work before proposing it
 
