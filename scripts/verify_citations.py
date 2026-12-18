@@ -114,7 +114,8 @@ DOI_RE = re.compile(r"(?:doi\.org/|/doi/(?:abs/|full/)?)(?P<doi>10\.\d{4,9}/[^\s
 GITHUB_RE = re.compile(r"github\.com/(?P<owner>[\w.-]+)/(?P<repo>[\w.-]+)", re.I)
 HUNK_RE = re.compile(r"^@@ -\d+(?:,\d+)? \+(?P<start>\d+)(?:,(?P<count>\d+))? @@")
 
-CITATION_TITLE_RE = re.compile(br'<meta name="citation_title" content="([^"]+)"')
+# Digital Commons (bepress) repositories prefix the same tags with bepress_.
+CITATION_TITLE_RE = re.compile(br'<meta name="(?:bepress_)?citation_title" content="([^"]+)"')
 
 
 def norm(text):
@@ -369,13 +370,19 @@ def _crossref_fields(msg):
 
 PROCEEDINGS_HOSTS = ("openaccess.thecvf.com", "proceedings.mlr.press",
                      "papers.nips.cc", "proceedings.neurips.cc",
-                     "ecva.net", "ojs.aaai.org", "ijcai.org")
+                     "ecva.net", "ojs.aaai.org", "ijcai.org",
+                     # Theses and technical reports have no DOI or arXiv id.
+                     # The institution's own repository page is their primary
+                     # record and carries the same citation metadata.
+                     "keep.lib.asu.edu", "era.ed.ac.uk",
+                     "mspace.lib.umanitoba.ca", "ir.lib.uwo.ca",
+                     "scholarworks.rit.edu", "www.ite.or.jp")
 # openaccess.thecvf.com/content/CVPR2022/... and the older
 # openaccess.thecvf.com/content_CVPR_2020/... both name the venue and year.
 # Workshop proceedings carry a trailing W (content/WACV2023W/...); without it a
 # workshop paper would be reported as disagreeing with its own URL.
 CVF_URL_RE = re.compile(r"thecvf\.com/content[_/](?P<venue>[A-Za-z]+)_?(?P<year>(?:19|20)\d{2})(?P<workshop>W)?/", re.I)
-CITATION_DATE_RE = re.compile(br'<meta name="citation_(?:publication_date|date)" content="(\d{4})')
+CITATION_DATE_RE = re.compile(br'<meta name="(?:bepress_)?citation_(?:publication_date|date)" content="(\d{4})')
 TRAILING_ACRONYM_RE = re.compile(r"\s*\([^()]{1,24}\)\s*$")
 
 

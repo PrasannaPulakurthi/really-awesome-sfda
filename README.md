@@ -1523,6 +1523,7 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 
 #### 2025
 
+- DAD++: Improved Data-free Test Time Adversarial Defense [`paper`](https://doi.org/10.1016/j.neucom.2025.129453) [`arxiv`](https://arxiv.org/abs/2309.05132) `Neurocomputing'25`
 - On the Adversarial Risk of Test Time Adaptation: An Investigation into Realistic Test-Time Data Poisoning [`paper`](https://iclr.cc/virtual/2025/poster/30848) [`code`](https://github.com/Gorilla-Lab-SCUT/RTTDP) `ICLR'25` [![Stars](https://img.shields.io/github/stars/Gorilla-Lab-SCUT/RTTDP?style=social)](https://github.com/Gorilla-Lab-SCUT/RTTDP)
 - On the Adversarial Vulnerability of Label-Free Test-Time Adaptation [`paper`](https://iclr.cc/virtual/2025/poster/29905) [`code`](https://github.com/Restuccia-Group/tta-adv) `ICLR'25` [![Stars](https://img.shields.io/github/stars/Restuccia-Group/tta-adv?style=social)](https://github.com/Restuccia-Group/tta-adv)
 - Protecting Model Adaptation from Trojans in the Unlabeled Data [`paper`](https://doi.org/10.1609/aaai.v39i19.34250) `AAAI'25`
@@ -1540,7 +1541,6 @@ Within each section, entries are sorted by year (descending) and then alphabetic
 - A source free domain adaptation model based on adversarial learning for image classification [`paper`](https://doi.org/10.1007/s10489-022-04026-w) `Applied Intelligence'23`
 - AdaptGuard: Defending Against Universal Attacks for Model Adaptation [`arxiv`](https://arxiv.org/abs/2303.10594) `ICCV'23`
 - Adversarially Robust Source-free Domain Adaptation with Relaxed Adversarial Training [`paper`](https://doi.org/10.1109/icme55011.2023.00456) [`code`](https://github.com/Coxy7/RAT) `ICME'23` [![Stars](https://img.shields.io/github/stars/Coxy7/RAT?style=social)](https://github.com/Coxy7/RAT)
-- DAD++: Improved Data-free Test Time Adversarial Defense [`arxiv`](https://arxiv.org/abs/2309.05132) `arXiv'23`
 - Domain Adaptation with Adversarial Training on Penultimate Activations [`paper`](https://doi.org/10.1609/aaai.v37i8.26185) [`arxiv`](https://arxiv.org/abs/2208.12853) [`code`](https://github.com/tsun/APA) `AAAI'23` [![Stars](https://img.shields.io/github/stars/tsun/APA?style=social)](https://github.com/tsun/APA)
 - SSDA: Secure Source-Free Domain Adaptation [`paper`](https://openaccess.thecvf.com/content/ICCV2023/html/Ahmed_SSDA_Secure_Source-Free_Domain_Adaptation_ICCV_2023_paper.html) [`code`](https://github.com/ML-Security-Research-LAB/SSDA) `ICCV'23` [![Stars](https://img.shields.io/github/stars/ML-Security-Research-LAB/SSDA?style=social)](https://github.com/ML-Security-Research-LAB/SSDA)
 
