@@ -31,7 +31,8 @@ One line per paper, in this exact shape:
 - Link labels in use: `paper`, `arxiv`, `code`, `project`, `pdf`, `dataset`.
 - Where a repository exists, include `code` — it is the single most useful
   field in the list for a reader trying to build on the work.
-- Order within a section is newest first.
+- Order within a section is newest first: each entry goes under its `#### YYYY`
+  year sub-heading, alphabetical by title within that year.
 
 ## Before you open a PR
 

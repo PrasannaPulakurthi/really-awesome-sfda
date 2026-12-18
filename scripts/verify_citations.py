@@ -372,7 +372,9 @@ PROCEEDINGS_HOSTS = ("openaccess.thecvf.com", "proceedings.mlr.press",
                      "ecva.net", "ojs.aaai.org", "ijcai.org")
 # openaccess.thecvf.com/content/CVPR2022/... and the older
 # openaccess.thecvf.com/content_CVPR_2020/... both name the venue and year.
-CVF_URL_RE = re.compile(r"thecvf\.com/content[_/](?P<venue>[A-Za-z]+)_?(?P<year>(?:19|20)\d{2})", re.I)
+# Workshop proceedings carry a trailing W (content/WACV2023W/...); without it a
+# workshop paper would be reported as disagreeing with its own URL.
+CVF_URL_RE = re.compile(r"thecvf\.com/content[_/](?P<venue>[A-Za-z]+)_?(?P<year>(?:19|20)\d{2})(?P<workshop>W)?/", re.I)
 CITATION_DATE_RE = re.compile(br'<meta name="citation_(?:publication_date|date)" content="(\d{4})')
 TRAILING_ACRONYM_RE = re.compile(r"\s*\([^()]{1,24}\)\s*$")
 
@@ -405,6 +407,8 @@ def resolve_proceedings(url):
     u = CVF_URL_RE.search(url)
     if u:
         venue = u.group("venue").upper()
+        if u.group("workshop"):
+            venue += " WORKSHOPS"
         year = int(u.group("year"))
     else:
         d = CITATION_DATE_RE.search(raw)
@@ -599,7 +603,7 @@ def verify(entries, delay=1.0, check_venues=True, progress_every=0):
                         findings.append(Finding("warn", label,
                             "entry title differs from the proceedings page: '%s'"
                             % ptitle))
-                    if pvenue and e.venue and pvenue != e.venue.upper():
+                    if pvenue and e.venue and pvenue.upper() != e.venue.upper():
                         findings.append(Finding("warn", label,
                             "entry says %s but the proceedings URL says %s"
                             % (e.venue, pvenue)))
